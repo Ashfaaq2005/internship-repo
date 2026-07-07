@@ -1,0 +1,51 @@
+Date,Category,Description,Amount,Payment_Mode
+2026-01-01,Food,Breakfast,120,UPI
+2026-01-01,Transport,Bus Fare,40,Cash
+2026-01-02,Food,Lunch,180,UPI
+2026-01-02,Entertainment,Movie Ticket,300,Credit Card
+2026-01-03,Shopping,Groceries,1500,UPI
+2026-01-03,Bills,Electricity Bill,2200,Net Banking
+2026-01-04,Food,Dinner,250,Cash
+2026-01-04,Transport,Petrol,1000,Debit Card
+2026-01-05,Education,Books,700,UPI
+2026-01-05,Entertainment,OTT Subscription,499,UPI
+2026-01-06,Healthcare,Medicines,450,Cash
+2026-01-06,Food,Snacks,90,Cash
+2026-01-07,Shopping,Clothes,2500,Credit Card
+2026-01-07,Bills,Internet Bill,799,UPI
+2026-01-08,Transport,Auto Fare,180,Cash
+2026-01-08,Food,Coffee,150,UPI
+2026-01-09,Entertainment,Amusement Park,1800,Credit Card
+2026-01-09,Travel,Train Ticket,1200,Debit Card
+2026-01-10,Food,Dinner,320,Cash
+2026-01-10,Others,Donation,500,UPI
+2026-01-11,Rent,House Rent,12000,Net Banking
+2026-01-11,Food,Breakfast,130,Cash
+2026-01-12,Shopping,Shoes,2800,Debit Card
+2026-01-12,Transport,Metro Ticket,60,UPI
+2026-01-13,Healthcare,Doctor Visit,900,Cash
+2026-01-13,Food,Lunch,220,UPI
+2026-01-14,Bills,Water Bill,650,Net Banking
+2026-01-14,Entertainment,Concert Ticket,2500,Credit Card
+2026-01-15,Food,Dinner,280,Cash
+2026-01-15,Transport,Cab Fare,350,UPI
+2026-01-16,Shopping,Mobile Accessories,1100,Debit Card
+2026-01-16,Education,Online Course,2000,Credit Card
+2026-01-17,Food,Juice,80,Cash
+2026-01-17,Entertainment,Gaming,600,UPI
+2026-01-18,Transport,Bike Service,1800,Debit Card
+2026-01-18,Bills,Gas Bill,950,UPI
+2026-01-19,Food,Pizza,550,Credit Card
+2026-01-19,Healthcare,Medical Test,1500,Cash
+2026-01-20,Shopping,Grocery,2200,UPI
+2026-01-20,Travel,Flight Ticket,6500,Credit Card
+2026-01-21,Food,Ice Cream,150,Cash
+2026-01-21,Transport,Bus Fare,40,Cash
+2026-01-22,Entertainment,Cricket Match,1200,Debit Card
+2026-01-22,Education,Exam Fee,1000,UPI
+2026-01-23,Food,Lunch,240,UPI
+2026-01-23,Bills,Mobile Recharge,399,UPI
+2026-01-24,Shopping,Kitchen Items,1700,Debit Card
+2026-01-24,Transport,Petrol,1200,Credit Card
+2026-01-25,Entertainment,Theme Park,2200,Credit Card
+2026-01-25,Others,Gift,800,Cash
